@@ -1,5 +1,3 @@
-# **Hemsideprojektet**
-
 ## Planering för hemsideprojektet
 
 ## **Kundbeskrivning:**
