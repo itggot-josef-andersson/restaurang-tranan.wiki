@@ -31,8 +31,6 @@ Alla andra länkar kommer vara länkade till varandra så att man på enklaste m
 ### _Hem:_
 Hemknappen är till för att återgå till själva startsidan där man kan hitta information såsom restaurangens utveckling och historia i form av text. Vid startsidan så kommer det även ingå en bild på hur själva restaurangen ser ut inifrån så att besökaren får en inblick på själva restaurangen innan man besöker.
 
-
-
 ### _På Menyn:_
 Som det låter så visar denna knappen vad som finns på själva menyn. Den visar alla olika sorts rätter som restaurangen säljer. Vilka priser som ingår på rätterna och vilka erbjudanden vi har just den dagen man besöker på. Det kommer finnas kort information om vad varje rätt innehåller, sedan så kommer det självklart finnas en bild på hur själva rätten ser ut.
 
