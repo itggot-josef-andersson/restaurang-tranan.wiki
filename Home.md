@@ -45,7 +45,7 @@ I denna sida kan man se vart själva restaurangen ligger och hur man på enklast
 ### _Kontakt:_
 Kontakt sidan är till för att ifall man nu har några frågor man vill få besvarade. Man har alternativen att antingen ringa och prata eller så kan man använda den klassiska metoden och mejla. Vill man exempelvis prata med restaurangs chefen så finns hans namn upplagt och själva restaurangs adressen ingår ifall man vill besöka restaurangen personligen.
 
-### _Utvärdering:_
+## _Utvärdering:_
 Vart ska man börja, sidan som vi har skapat är skapad enligt de kraven som står att vi måste uppfylla och vi har försökt göra så att sidan ser så “proffsig” ut som möjligt. Samarbetet mellan oss båda i projektet har funkat galant då vi alltid ligger till bra planerings mesigt. Vi har i stort sätt liknande idéer över hur de skrivna texterna och sidan skall se ut. Detta speglar sig i stort sätt den klara sidan som vi har skapat som du då kommer få se. Texterna vi har skrivit är skrivna på bästa möjliga sätt där vi även har utgått från de skrivna betygskriterierna.
 
 Arbetet med själva uppgiften har funkat riktigt bra då vi har jobbat effektivt sen lektion 1. Vi är riktigt nöjda över resultaten vi har fått fram från både de skrivna texterna och den skapade sidan. Sidan fungerar som den skall då den är enkel att orientera sig i. Sidan är då skapad utefter de skrivna texterna.
