@@ -49,3 +49,19 @@ Vart ska man börja, sidan som vi har skapat är skapad enligt de kraven som st�
 Arbetet med själva uppgiften har funkat riktigt bra då vi har jobbat effektivt sen lektion 1. Vi är riktigt nöjda över resultaten vi har fått fram från både de skrivna texterna och den skapade sidan. Sidan fungerar som den skall då den är enkel att orientera sig i. Sidan är då skapad utefter de skrivna texterna.
 
 Texter: Kundbeskrivning, Målgrupp, personas, Scenarios, Flödesschema/Sitemap
+
+## Sitemap:
+index:
+![](https://github.com/itggot-josef-andersson/restaurang-tranan/raw/master/crap/0_hem.jpg)
+
+meny:
+![](https://github.com/itggot-josef-andersson/restaurang-tranan/raw/master/crap/1_menyn.jpg)
+
+boka:
+![](https://github.com/itggot-josef-andersson/restaurang-tranan/raw/master/crap/2_boka.jpg)
+
+hitta:
+![](https://github.com/itggot-josef-andersson/restaurang-tranan/raw/master/crap/3_hitta.jpg)
+
+kontakt:
+![](https://github.com/itggot-josef-andersson/restaurang-tranan/raw/master/crap/4_kontakt.jpg)
